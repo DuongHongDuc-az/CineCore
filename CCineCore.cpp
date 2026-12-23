@@ -1141,7 +1141,7 @@ bool CCineCore :: LoadAllFromFiles(const char* moviesFile = "movies.csv", const 
     return anyLoaded;
 }
 
-void CCineCore :: SeedSampleDate(){
+void CCineCore :: SeedSampleData(){
     ClearAll();
     
     AddMovie(C2DMovie("MV001", "Dune Part Two", "Khoa hoc vien tuong", 166, 85000.0, "T13", "Phu de Viet"));

@@ -131,7 +131,7 @@ public:
    void SaveAllToFiles(const char* moviesFile = "movies.csv", const char* roomsFile = "rooms.csv", const char* showtimesFile = "showtimes.csv", const char* customersFile = "customers.csv", const char* staffsFile = "staffs.csv", const char* ticketsFile = "tickets.csv") const;
    bool LoadAllFromFiles(const char* moviesFile = "movies.csv", const char* roomsFile = "rooms.csv", const char* showtimesFile = "showtimes.csv",  const char* customersFile = "customers.csv", const char* staffsFile = "staffs.csv", const char* ticketsFile = "tickets.csv");
 
-   void SeedSampleDate();
+   void SeedSampleData();
 };
 
 #endif

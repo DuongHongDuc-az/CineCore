@@ -50,7 +50,7 @@ void C3DMovie :: PrintInfo() const{
 
 CMyString C3DMovie :: ToFileString() const{
     CMyString sep(",");
-    return CMyString("3D") + sep + CMovie::ToFileString() + sep + CMyString::DoubleToMyTring(m_3DGlassFee) + sep + m_3DAudioFormat;
+    return CMyString("3D") + sep + CMovie::ToFileString() + sep + CMyString::DoubleToMyString(m_3DGlassFee) + sep + m_3DAudioFormat;
 }
 
 void C3DMovie :: FromFileString(const CMyString& line){

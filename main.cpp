@@ -414,7 +414,7 @@ int main(){
     }
     else{
         cout << "[SYSTEM] No exist file CSV. Create sample data." << endl;
-        core.SeedSampleDate();
+        core.SeedSampleData();
         try{
             core.SaveAllToFiles();
             cout << "[SYSTEM] Created sample data and save to file CSV." << endl;

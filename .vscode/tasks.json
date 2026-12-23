@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build CineCore",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-std=c++17",
+                "-g",
+                "${fileDirname}\\main.cpp",
+                "${fileDirname}\\CMyString.cpp",
+                "${fileDirname}\\CPerson.cpp",
+                "${fileDirname}\\CMovie.cpp",
+                "${fileDirname}\\CTicket.cpp",
+                "${fileDirname}\\CRoom.cpp",
+                "${fileDirname}\\CCineCore.cpp",
+                "-o",
+                "${fileDirname}\\CineCore.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$gcc"
+        }
+    ]
+}
